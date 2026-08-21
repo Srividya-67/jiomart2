@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>JioMart Clone - Online Shopping</title>
+
+    <link rel="stylesheet"
+          href="css/style.css">
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+</head>
+
+<body>
+
+
+<!-- ================= TOP BAR ================= -->
+
+<div class="top-bar">
+
+    <span>
+        Welcome to ShopMart
+    </span>
+
+    <div>
+        <span>About Us</span>
+        <span>Help</span>
+        <span>Contact</span>
+    </div>
+
+</div>
+
+
+<!-- ================= NAVBAR ================= -->
+
+<header class="navbar">
+
+    <a href="index.html" class="logo">
+        <span>shop</span>mart
+    </a>
+
+
+    <div class="delivery">
+
+        <span class="pin">📍</span>
+
+        <div>
+
+            <small>Deliver to</small>
+
+            <strong>Select Location</strong>
+
+        </div>
+
+    </div>
+
+
+    <div class="search-box">
+
+        <input
+            id="searchInput"
+            type="text"
+            placeholder="Search for products, brands and more"
+        >
+
+        <button onclick="searchProducts()">
+            🔍
+        </button>
+
+    </div>
+
+
+    <div class="nav-actions">
+
+        <a href="#" class="nav-action">
+            <span>👤</span>
+            <small>Login</small>
+        </a>
+
+        <a href="#" class="nav-action">
+            <span>♡</span>
+            <small>Wishlist</small>
+        </a>
+
+        <a href="cart.html" class="nav-action">
+
+            <span>🛒</span>
+
+            <small>
+                Cart
+                <b id="cartCount">0</b>
+            </small>
+
+        </a>
+
+    </div>
+
+</header>
+
+
+<!-- ================= CATEGORY MENU ================= -->
+
+<nav class="category-menu">
+
+    <a href="products.html?category=Grocery">
+        Grocery
+    </a>
+
+    <a href="products.html?category=Electronics">
+        Electronics
+    </a>
+
+    <a href="products.html?category=Fashion">
+        Fashion
+    </a>
+
+    <a href="products.html?category=Beauty">
+        Beauty
+    </a>
+
+    <a href="products.html?category=Home">
+        Home & Kitchen
+    </a>
+
+    <a href="products.html?category=Fruits">
+        Fruits
+    </a>
+
+    <a href="products.html?category=Books">
+        Books
+    </a>
+
+    <a href="products.html?category=Furniture">
+        Furniture
+    </a>
+
+</nav>
+
+
+<!-- ================= HERO ================= -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <p>BIG SAVINGS EVERY DAY</p>
+
+        <h1>
+            Everything You Need
+            <br>
+            At Great Prices
+        </h1>
+
+        <span>
+            Shop groceries, electronics,
+            fashion, beauty and more.
+        </span>
+
+        <br>
+
+        <a
+            href="products.html"
+            class="primary-btn"
+        >
+            SHOP NOW
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CATEGORIES ================= -->
+
+<section class="section">
+
+    <div class="section-heading">
+
+        <h2>
+            Shop By Category
+        </h2>
+
+        <a href="products.html">
+            View All →
+        </a>
+
+    </div>
+
+
+    <div class="category-grid">
+
+
+        <a
+            href="products.html?category=Grocery"
+            class="category-card"
+        >
+
+            <div class="category-icon grocery">
+                🛒
+            </div>
+
+            <h3>Grocery</h3>
+
+            <p>Daily Essentials</p>
+
+        </a>
+
+
+        <a
+            href="products.html?category=Fruits"
+            class="category-card"
+        >
+
+            <div class="category-icon fruits">
+                🍎
+            </div>
+
+            <h3>Fruits</h3>
+
+            <p>Fresh Produce</p>
+
+        </a>
+
+
+        <a
+            href="products.html?category=Electronics"
+            class="category-card"
+        >
+
+            <div class="category-icon electronics">
+                📱
+            </div>
+
+            <h3>Electronics</h3>
+
+            <p>Latest Gadgets</p>
+
+        </a>
+
+
+        <a
+            href="products.html?category=Fashion"
+            class="category-card"
+        >
+
+            <div class="category-icon fashion">
+                👕
+            </div>
+
+            <h3>Fashion</h3>
+
+            <p>Latest Styles</p>
+
+        </a>
+
+
+        <a
+            href="products.html?category=Beauty"
+            class="category-card"
+        >
+
+            <div class="category-icon beauty">
+                💄
+            </div>
+
+            <h3>Beauty</h3>
+
+            <p>Beauty Products</p>
+
+        </a>
+
+
+        <a
+            href="products.html?category=Home"
+            class="category-card"
+        >
+
+            <div class="category-icon home">
+                🏠
+            </div>
+
+            <h3>Home</h3>
+
+            <p>Home Essentials</p>
+
+        </a>
+
+
+        <a
+            href="products.html?category=Books"
+            class="category-card"
+        >
+
+            <div class="category-icon books">
+                📚
+            </div>
+
+            <h3>Books</h3>
+
+            <p>Books & Stationery</p>
+
+        </a>
+
+
+        <a
+            href="products.html?category=Furniture"
+            class="category-card"
+        >
+
+            <div class="category-icon furniture">
+                🛋️
+            </div>
+
+            <h3>Furniture</h3>
+
+            <p>Home Furniture</p>
+
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- ================= DEAL ================= -->
+
+<section class="deal-banner">
+
+    <div>
+
+        <p>LIMITED TIME OFFER</p>
+
+        <h2>
+            UP TO 50% OFF
+        </h2>
+
+        <span>
+            On selected products
+        </span>
+
+        <br>
+
+        <a href="products.html">
+            Shop Deals →
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- ================= PRODUCTS ================= -->
+
+<section class="section">
+
+    <div class="section-heading">
+
+        <h2>
+            Best Sellers
+        </h2>
+
+        <a href="products.html">
+            View All →
+        </a>
+
+    </div>
+
+
+    <div
+        id="homeProducts"
+        class="product-grid"
+    >
+
+    </div>
+
+</section>
+
+
+<!-- ================= FEATURES ================= -->
+
+<section class="features">
+
+    <div>
+
+        <span>🚚</span>
+
+        <h3>Fast Delivery</h3>
+
+        <p>
+            Quick delivery to your doorstep
+        </p>
+
+    </div>
+
+
+    <div>
+
+        <span>💰</span>
+
+        <h3>Best Prices</h3>
+
+        <p>
+            Great deals every day
+        </p>
+
+    </div>
+
+
+    <div>
+
+        <span>🔒</span>
+
+        <h3>Secure Payment</h3>
+
+        <p>
+            Safe payment options
+        </p>
+
+    </div>
+
+
+    <div>
+
+        <span>↩️</span>
+
+        <h3>Easy Returns</h3>
+
+        <p>
+            Hassle-free returns
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="footer-grid">
+
+        <div>
+
+            <h3>SHOPMART</h3>
+
+            <p>
+                Your one-stop online shopping
+                destination for everyday needs.
+            </p>
+
+        </div>
+
+
+        <div>
+
+            <h3>SHOP</h3>
+
+            <a href="products.html?category=Grocery">
+                Grocery
+            </a>
+
+            <a href="products.html?category=Electronics">
+                Electronics
+            </a>
+
+            <a href="products.html?category=Fashion">
+                Fashion
+            </a>
+
+            <a href="products.html?category=Beauty">
+                Beauty
+            </a>
+
+        </div>
+
+
+        <div>
+
+            <h3>HELP</h3>
+
+            <a href="#">Contact Us</a>
+
+            <a href="#">FAQ</a>
+
+            <a href="#">Shipping</a>
+
+            <a href="#">Returns</a>
+
+        </div>
+
+
+        <div>
+
+            <h3>FOLLOW US</h3>
+
+            <p>Instagram</p>
+            <p>Facebook</p>
+            <p>YouTube</p>
+
+        </div>
+
+    </div>
+
+
+    <div class="copyright">
+
+        © 2026 ShopMart | Educational Project
+
+    </div>
+
+</footer>
+
+
+<script src="js/products.js"></script>
+
+<script>
+
+    displayHomeProducts();
+
+    updateCartCount();
+
+
+    function searchProducts() {
+
+        const value =
+            document
+            .getElementById("searchInput")
+            .value;
+
+        if (value.trim() !== "") {
+
+            window.location.href =
+                "products.html?search=" +
+                encodeURIComponent(value);
+
+        }
+
+    }
+
+</script>
+
+</body>
+
+</html>
